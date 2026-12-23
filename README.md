@@ -1,11 +1,11 @@
 # Two-Tier Washout Buyer
 
-[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-fa2d5333)
-[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/shincanx/solpaper23-washout-m4q8z1/rank.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-fa2d5333)
-[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/shincanx/solpaper23-washout-m4q8z1/reward.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/shincanx/solpaper23-washout-m4q8z1/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/shincanx/solpaper23-washout-m4q8z1/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 
 Deterministic paper-trading bot for the make.fun bounty
-[Solana 1H Bar Paper Sprint](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[Solana 1H Bar Paper Sprint](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 (`bars-replay/v1`, seven Solana assets, 10,000 USDC paper capital).
 
 ## Strategy
